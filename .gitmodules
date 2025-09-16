@@ -1,0 +1,12 @@
+[submodule "submodules/vim-solarized8"]
+	path = submodules/vim-solarized8
+	url = https://github.com/lifepillar/vim-solarized8.git
+[submodule "submodules/lsp"]
+	path = submodules/lsp
+	url = https://github.com/yegappan/lsp.git
+[submodule "submodules/vim-bufferline"]
+	path = submodules/vim-bufferline
+	url = https://github.com/bling/vim-bufferline.git
+[submodule "submodules/vim-gitgutter"]
+	path = submodules/vim-gitgutter
+	url = https://github.com/airblade/vim-gitgutter.git
